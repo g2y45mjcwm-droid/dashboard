@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dashboard-v202612201513';
+const CACHE_NAME = 'dashboard-v202612201612';
 const urlsToCache = [
   'https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js'
 ];
